@@ -1,0 +1,23 @@
+[
+  {
+    "name": "length",
+    "type": "Slider",
+    "description": "Brace length",
+    "range": "18,40",
+    "defaultValue": 26
+  },
+  {
+    "name": "width",
+    "type": "Slider",
+    "description": "Brace width",
+    "range": "6,14",
+    "defaultValue": 8
+  },
+  {
+    "name": "depth",
+    "type": "Slider",
+    "description": "Brace depth",
+    "range": "3,8",
+    "defaultValue": 4
+  }
+]

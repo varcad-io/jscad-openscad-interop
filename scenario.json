@@ -1,0 +1,6 @@
+{
+  "title": "JSCAD + OpenSCAD Interop",
+  "entryPath": "/index.js",
+  "linkedLibraries": ["JSCAD Modeling"],
+  "features": ["jscad", "openscad-interop", "widgets", "scad-use"]
+}
