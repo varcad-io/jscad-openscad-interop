@@ -3,7 +3,8 @@
 This repository demonstrates:
 
 - a JSCAD entrypoint
-- importing an OpenSCAD module via `?use`
+- an OpenSCAD bridge source compiled on the server
+- a JSCAD consumer importing the bridged STL asset
 - variable widgets feeding the JS entrypoint
 
 Suggested linked libraries:

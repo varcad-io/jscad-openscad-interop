@@ -1,0 +1,22 @@
+{
+  "defaultEntryId": "preview",
+  "entrypoints": {
+    "preview": {
+      "path": "/index.js",
+      "engine": "jscad",
+      "label": "JSCAD preview"
+    }
+  },
+  "bridges": [
+    {
+      "id": "brace-stl",
+      "source": "/bridge/brace.scad",
+      "engine": "openscad",
+      "format": "stl",
+      "target": "/.varcad/bridge/brace.stl",
+      "consumers": [
+        "/index.js"
+      ]
+    }
+  ]
+}
