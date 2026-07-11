@@ -1,3 +1,5 @@
+[![JSCAD + OpenSCAD Interop geometry preview](https://s3.us-east-1.amazonaws.com/varcad.io/repository-previews/13/34/orbit.webp)](https://varcad.io/varcad-io/jscad-openscad-interop)
+
 # JSCAD + OpenSCAD Interop
 
 This repository demonstrates:
