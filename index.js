@@ -1,15 +1,16 @@
 import * as modeling from "@jscad/modeling";
-import braceModel from "./.varcad/bridge/brace.stl";
+import * as braceLib from "./parts/brace.scad?use";
 
 export function main({ variables = {} } = {}) {
   const length = Number(variables.length || 26);
+  const width = Number(variables.width || 8);
   const depth = Number(variables.depth || 4);
 
   return modeling.booleans.union(
-    braceModel,
+    braceLib.brace(length, width, depth),
     modeling.transforms.translate(
-      [Math.max(0, length * 0.22), 0, depth * 0.75],
-      modeling.primitives.sphere({ radius: depth * 0.7, segments: 24 }),
+      [0, 0, depth * 0.75],
+      modeling.primitives.sphere({ radius: depth * 0.6, segments: 24 }),
     ),
   );
 }
